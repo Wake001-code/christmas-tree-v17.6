@@ -90,9 +90,17 @@ start http://127.0.0.1:8123/index.html
 - 首次加载依赖 CDN，网络差会一直停在 `SYSTEM INITIALIZING`；手机上建议 Wi-Fi。
 - 手机端为性能考虑默认只生成 700 个装饰，想要更密可在“粒子控制”里把「装饰密度」拉到 1600。
 
+## 背景音乐署名
+
+- 曲目：**Heartwarming** —— Kevin MacLeod（incompetech.com）
+- 授权：Creative Commons Attribution 4.0 International（CC BY 4.0）
+- 来源：https://incompetech.com/music/royalty-free/index.html?track=Heartwarming
+- 说明：页面默认随仓库加载 `bgm.mp3`，首次点击/触摸画面后开始播放；可在设置里用本地上传的音乐替换，上传的音乐只保存在当前浏览器。
+
 ## 文件
 
 - `index.html` —— 修好换行 + 手机适配的完整单文件应用（桌面/手机同一份）
+- `bgm.mp3` —— 默认背景音乐（Kevin MacLeod, CC BY 4.0）
 - `raw_text_from_feishu.txt` —— 从飞书块里原样拼出的代码文本（未修复换行，留档）
 - `full_doc.txt` —— 整篇文档的纯文本（含源提示词与排障说明）
 - `shots/tree_mode2.png` / `shots/scatter_mode.png` —— 桌面：聚合态 / 散开态
